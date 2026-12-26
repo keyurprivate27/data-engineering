@@ -1,0 +1,51 @@
+product_id,product_name,category,cost_price,selling_price
+P001,Laptop,Electronics,35263,42243
+P002,Mouse,Accessories,442,1185
+P003,Keyboard,Accessories,1048,1419
+P004,Office Chair,Furniture,2776,3635
+P005,Monitor,Electronics,8370,11084
+P006,Headphones,Accessories,1495,2284
+P007,Printer,Electronics,6624,8984
+P008,Desk,Furniture,4913,6416
+P009,Webcam,Accessories,997,1496
+P010,Tablet,Electronics,18049,23674
+P011,USB Drive,Accessories,470,812
+P012,Router,Electronics,2016,3020
+P013,Bookshelf,Furniture,3239,4946
+P014,Speaker,Accessories,1527,2889
+P015,Smartphone,Electronics,22334,28661
+P016,Lamp,Furniture,750,1162
+P017,SSD,Electronics,2706,4545
+P018,Power Bank,Accessories,1073,1611
+P019,Filing Cabinet,Furniture,5627,7396
+P020,Microphone,Accessories,2097,3749
+P021,Laptop Model 2,Electronics,35229,42143
+P022,Mouse Model 2,Accessories,516,687
+P023,Keyboard Model 2,Accessories,942,1673
+P024,Office Chair Model 2,Furniture,2627,3577
+P025,Monitor Model 2,Electronics,8226,11063
+P026,Headphones Model 2,Accessories,1250,1851
+P027,Printer Model 2,Electronics,6833,9053
+P028,Desk Model 2,Furniture,4928,6015
+P029,Webcam Model 2,Accessories,1396,1495
+P030,Tablet Model 2,Electronics,18474,23771
+P031,USB Drive Model 2,Accessories,684,692
+P032,Router Model 2,Electronics,1885,3016
+P033,Bookshelf Model 2,Furniture,3248,4692
+P034,Speaker Model 2,Accessories,1609,2610
+P035,Smartphone Model 2,Electronics,22462,28060
+P036,Lamp Model 2,Furniture,784,1488
+P037,SSD Model 2,Electronics,2501,4199
+P038,Power Bank Model 2,Accessories,1035,1965
+P039,Filing Cabinet Model 2,Furniture,5646,7633
+P040,Microphone Model 2,Accessories,2356,3948
+P041,Laptop Model 3,Electronics,35401,42569
+P042,Mouse Model 3,Accessories,638,1235
+P043,Keyboard Model 3,Accessories,1049,1358
+P044,Office Chair Model 3,Furniture,2597,3803
+P045,Monitor Model 3,Electronics,8111,10559
+P046,Headphones Model 3,Accessories,1496,2553
+P047,Printer Model 3,Electronics,6777,8562
+P048,Desk Model 3,Furniture,4882,6321
+P049,Webcam Model 3,Accessories,929,1451
+P050,Tablet Model 3,Electronics,18299,23488
